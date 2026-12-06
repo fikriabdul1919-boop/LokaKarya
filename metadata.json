@@ -1,0 +1,6 @@
+{
+  "name": "LokaKarya Commerce",
+  "description": "Platform e-commerce kurasi produk gaya hidup, kerajinan, dan interior Indonesia dengan storefront pembeli dan dashboard admin terintegrasi Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
